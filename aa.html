@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>陈老师课题组 - 赣南医科大学</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            fudan: {
+              blue: '#002F6C',
+              light: '#E6F2FF',
+              gray: '#666666'
+            }
+          },
+          fontFamily: {
+            simsun: ['SimSun', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style type="text/tailwindcss">
+    @layer utilities {
+      .nav-top-active { @apply bg-fudan-blue text-white; }
+      .nav-side-active { @apply bg-fudan-light text-fudan-blue font-bold; }
+      .hover-bg-light { @apply hover:bg-fudan-light transition-colors; }
+      .section-hide { @apply hidden; }
+    }
+  </style>
+</head>
+<body class="font-simsun text-gray-800">
+  <!-- 顶部Logo区 -->
+  <div class="bg-fudan-blue text-white">
+    <div class="container mx-auto px-4">
+      <div class="flex items-center py-2">
+        <div class="w-12 h-12 bg-white rounded mr-3 flex items-center justify-center">
+          <span class="text-fudan-blue font-bold text-xl">陈</span>
+        </div>
+        <div>
+          <div class="font-bold text-lg">赣南医科大学</div>
+          <div class="text-sm text-white/80">Chen Lab</div>
+        </div>
+        <div class="ml-auto font-bold">Chen Lab</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 顶部主导航 -->
+  <div class="border-b border-fudan-blue bg-fudan-blue/5">
+    <div class="container mx-auto px-4">
+      <div class="flex space-x-0">
+        <a href="#home" class="nav-top-item py-2 px-4 inline-block nav-top-active">课题组首页</a>
+        <a href="#profile" class="nav-top-item py-2 px-4 inline-block hover-bg-light">课题组概况</a>
+        <a href="#members" class="nav-top-item py-2 px-4 inline-block hover-bg-light">组内成员</a>
+        <a href="#research" class="nav-top-item py-2 px-4 inline-block hover-bg-light">研究方向</a>
+        <a href="#achievements" class="nav-top-item py-2 px-4 inline-block hover-bg-light">科研成果</a>
+     
+      </div>
+    </div>
+  </div>
+
+  <!-- 主内容区 -->
+  <div class="container mx-auto px-4 py-4">
+    <div class="grid md:grid-cols-5 gap-4">
+      <!-- 左侧Banner图 -->
+      <div class="md:col-span-5">
+        <img src="aa.jpg" alt="课题组Banner" width="3000"height="5""w-full h-auto border border-gray-300">
+      </div>
+
+      <!-- 左侧侧边栏 + 右侧内容 -->
+      <div class="md:col-span-1">
+        <!-- 侧边栏导航（多级菜单） -->
+        <div class="border border-fudan-blue mb-4">
+          <div id="side-home" class="nav-side-title bg-fudan-blue text-white py-2 px-3 font-bold">课题组首页</div>
+        </div>
+
+        <div class="border border-fudan-blue mb-4">
+          <div id="side-profile" class="nav-side-title bg-fudan-blue text-white py-2 px-3 font-bold">课题组概况</div>
+          <ul class="divide-y divide-gray-200">
+            <li><a href="#profile-overview" class="side-item block py-2 px-3 hover-bg-light">概况</a></li>
+            <li><a href="#profile-lab" class="side-item block py-2 px-3 hover-bg-light">实验室</a></li>
+            <li><a href="#profile-equip" class="side-item block py-2 px-3 hover-bg-light">实验设备</a></li>
+          </ul>
+        </div>
+
+        <div class="border border-fudan-blue mb-4">
+          <div id="side-members" class="nav-side-title bg-fudan-blue text-white py-2 px-3 font-bold">组内成员</div>
+          <ul class="divide-y divide-gray-200">
+            <li><a href="#members-teacher" class="side-item block py-2 px-3 hover-bg-light">导师</a></li>
+            <li><a href="#members-others" class="side-item block py-2 px-3 hover-bg-light">其他成员</a></li>
+            <li><a href="#members-style" class="side-item block py-2 px-3 hover-bg-light">组内风采</a></li>
+          </ul>
+        </div>
+
+        <div class="border border-fudan-blue mb-4">
+          <div id="side-research" class="nav-side-title bg-fudan-blue text-white py-2 px-3 font-bold">研究方向</div>
+          <ul class="divide-y divide-gray-200">
+            <li><a href="#research-direction" class="side-item block py-2 px-3 hover-bg-light">研究方向</a></li>
+            <li><a href="#research-achieve" class="side-item block py-2 px-3 hover-bg-light">部分成果展示</a></li>
+          </ul>
+        </div>
+
+        
+      </div>
+
+      <!-- 右侧内容区 -->
+      <div class="md:col-span-4">
+        <!-- 课题组首页 -->
+        <section id="home-section" class="section-content">
+          <div class="font-bold text-lg text-fudan-blue mb-2">Chen Lab</div>
+          <ul class="space-y-2 text-fudan-gray">
+            <li>xx
+</li>
+            <li>xx
+</li>
+            <li>xx
+</li>
+            <li>xx
+</li>
+            <li>xx
+</li>
+           
+          </ul>
+          <div class="mt-4 text-right text-sm text-fudan-gray">
+            <span>每页14记录 总15记录 第1页</span>
+          </div>
+        </section>
+
+        <!-- 课题组概况 - 概况 -->
+        <section id="profile-overview-section" class="section-content section-hide">
+          <div class="font-bold text-lg text-fudan-blue mb-2">课题组概况</div>
+          <div class="text-fudan-gray leading-relaxed">
+            <p>陈老师课题组依托赣南医科大学医学技术学院，成立于2024年，是一支聚焦生物医学工程领域的创新研究团队。</p>
+            <p class="mt-2">xx。</p>
+            <p class="mt-2">xx</p>
+            <p class="mt-2">xx</p>
+          </div>
+        </section>
+
+        <!-- 课题组概况 - 实验室 -->
+        <section id="profile-lab-section" class="section-content section-hide">
+          <div class="font-bold text-lg text-fudan-blue mb-2">实验室</div>
+          <div class="text-fudan-gray">
+            <p>实验室位于赣南医科大学医学技术学院实验楼X楼，占地面积约150平方米，分为材料制备区、表征测试区、细胞实验区三个功能区域。</p>
+            <img src="https://picsum.photos/id/28/600/300" alt="实验室环境" class="w-full h-auto border border-gray-300 mt-3">
+          </div>
+        </section>
+
+        <!-- 课题组概况 - 实验设备 -->
+        <section id="profile-equip-section" class="section-content section-hide">
+          <div class="font-bold text-lg text-fudan-blue mb-2">实验设备</div>
+          <ul class="list-disc list-inside space-y-1 text-fudan-gray">
+            
+            <li>万能材料试验机</li>
+            <li>扫描电子显微镜（SEM）</li>
+            
+           
+          </ul>
+        </section>
+
+        <!-- 组内成员 - 导师 -->
+        <section id="members-teacher-section" class="section-content section-hide">
+          <div class="font-bold text-lg text-fudan-blue mb-2">导师</div>
+          <div class="flex flex-col md:flex-row gap-4 items-center">
+            <img src="a1.png" alt="陈超先教授" class="w-32 h-40 border border-gray-300">
+            <div class="text-fudan-gray">
+              <p><strong>陈超先</strong> 教授/博士生、硕士、本科生导师</p>
+              <ul class="mt-1 space-y-1 list-disc list-inside">
+        <li>中国医科大学、陕西科技大学兼职博导</li>
+        <li>苏州衡桦生物科技有限公司（创始人之一）兼职高级产品经理</li>
+        <li>2025苏州市园区领军人才、中国化学会会员</li>
+        <li>主持参与科研项目16项，发表SCI论文49篇，包括Nature Communication等顶级期刊</li>
+        <li>技术成果转化2项、发明专利16项；合作产生销售总额近1000万元</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+        <!-- 研究方向 -->
+        <section id="research-direction-section" class="section-content section-hide">
+          <div class="font-bold text-lg text-fudan-blue mb-2">研究方向</div>
+          <ul class="space-y-2 text-fudan-gray">
+            <li>生物基软骨修复智能材料</li>
+           
+          </ul>
+        </section>
+
+        
+
+        <!-- 其他模块默认占位 -->
+        <section id="members-others-section" class="section-content section-hide">
+          <div class="font-bold text-lg text-fudan-blue mb-2">其他成员</div>
+          <p class="text-fudan-gray">XXX</p>
+        </section>
+        <section id="members-style-section" class="section-content section-hide">
+          <div class="font-bold text-lg text-fudan-blue mb-2">组内风采</div>
+          <p class="text-fudan-gray">XXX</p>
+        </section>
+        <section id="research-achieve-section" class="section-content section-hide">
+          <div class="font-bold text-lg text-fudan-blue mb-2">部分成果展示</div>
+          <p class="text-fudan-gray">XXX</p>
+        </section>
+        <section id="achievements-section" class="section-content section-hide">
+          <div class="font-bold text-lg text-fudan-blue mb-2">科研成果</div>
+          <p class="text-fudan-gray">XXX</p>
+        </section>
+        
+      </div>
+    </div>
+  </div>
+
+  <!-- 页脚 -->
+  <footer class="bg-fudan-blue text-white py-3 mt-8">
+    <div class="container mx-auto px-4 text-center text-sm">
+      陈老师课题组 © 2026 赣南医科大学 
+    </div>
+  </footer>
+
+  <!-- 导航交互脚本 -->
+  <script>
+    // 元素获取
+    const topNavItems = document.querySelectorAll('.nav-top-item');
+    const sideItems = document.querySelectorAll('.side-item');
+    const sections = document.querySelectorAll('.section-content');
+    const sideTitles = document.querySelectorAll('.nav-side-title');
+
+    // 初始化：默认显示首页
+    showSection('home-section');
+    activeSideTitle('side-home');
+
+    // 顶部导航点击
+    topNavItems.forEach(item => {
+      item.addEventListener('click', function(e) {
+        e.preventDefault();
+        const targetId = this.getAttribute('href').substring(1);
+        
+        // 顶部导航激活状态
+        topNavItems.forEach(nav => nav.classList.remove('nav-top-active'));
+        this.classList.add('nav-top-active');
+
+        // 激活对应侧边栏标题
+        activeSideTitle(`side-${targetId}`);
+
+        // 显示对应主内容（默认显示侧边栏第一个子项）
+        const firstSideItem = document.querySelector(`#side-${targetId} + ul .side-item`);
+        if (firstSideItem) {
+          firstSideItem.click();
+        } else {
+          showSection(`${targetId}-section`);
+        }
+      });
+    });
+
+    // 侧边栏子项点击
+    sideItems.forEach(item => {
+      item.addEventListener('click', function(e) {
+        e.preventDefault();
+        const targetId = this.getAttribute('href').substring(1);
+        
+        // 侧边栏子项激活状态
+        sideItems.forEach(side => side.classList.remove('nav-side-active'));
+        this.classList.add('nav-side-active');
+
+        // 显示对应内容
+        showSection(`${targetId}-section`);
+      });
+    });
+
+    // 显示指定区块
+    function showSection(sectionId) {
+      sections.forEach(sec => sec.classList.add('section-hide'));
+      const targetSection = document.getElementById(sectionId);
+      if (targetSection) targetSection.classList.remove('section-hide');
+    }
+
+    // 激活侧边栏标题
+    function activeSideTitle(titleId) {
+      sideTitles.forEach(title => title.classList.remove('bg-fudan-blue', 'text-white'));
+      sideTitles.forEach(title => title.classList.add('bg-fudan-blue/5', 'text-fudan-gray'));
+      const targetTitle = document.getElementById(titleId);
+      if (targetTitle) {
+        targetTitle.classList.remove('bg-fudan-blue/5', 'text-fudan-gray');
+        targetTitle.classList.add('bg-fudan-blue', 'text-white');
+      }
+    }
+  </script>
+</body>
+</html>
